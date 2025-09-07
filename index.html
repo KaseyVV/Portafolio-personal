@@ -1,11 +1,176 @@
-!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Mi Portfolio - Kasey Andrade</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/styles/styles.css">
 </head>
 <body>
-    <h1>Hello World</h1>
+    <header class="header">
+        <div class="container header-content">
+            <a href="#" class="logo">Mi Portfolio</a>
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#acerca">Acerca de</a></li>
+                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="#proyectos">Proyectos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+            <button class="hamburger-menu" aria-label="Abrir menú">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="container">
+                <h1>¡Hola! Soy Kasey Andrade</h1>
+                <p>Estudiante de Ingeniería en Software</p>
+                <a href="#contacto" class="btn primary-btn">¡Contáctame!</a>
+            </div>
+        </section>
+
+        <section id="acerca" class="about-section section-padding">
+            <div class="container">
+                <h2 class="section-title">Acerca de Mí</h2>
+                <div class="about-content">
+                    <div class="about-image">
+                        <img src="https://via.placeholder.com/200" alt="Tu Imagen">
+                    </div>
+                    <div class="about-text">
+                        <p>Soy un desarrollador web frontend con pasión por crear interfaces de usuario atractivas y funcionales. Me especializo en la construcción de sitios web que no solo se vean bien, sino que también brinden una excelente experiencia de usuario.</p>
+                        <p>Creo en el poder del código limpio, el diseño responsivo y la accesibilidad web. Siempre me estoy actualizando con las últimas tendencias y tecnologías en desarrollo web, practico nuevos frameworks y contribuyo a proyectos de código abierto.</p>
+                        <p>Mi objetivo es transformar ideas complejas en soluciones web intuitivas y elegantes, superando siempre las expectativas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="habilidades" class="skills-section section-padding bg-light">
+            <div class="container">
+                <h2 class="section-title">Mis Habilidades</h2>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <h3>HTML</h3>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-progress="70%"><span>70%</span></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <h3>CSS</h3>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-progress="60%"><span>60%</span></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <h3>JavaScript</h3>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-progress="80%"><span>80%</span></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <h3>Responsive Design</h3>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-progress="95%"><span>95%</span></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <h3>React</h3>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-progress="70%"><span>70%</span></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <h3>Git & GitHub</h3>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-progress="90%"><span>90%</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="proyectos" class="projects-section section-padding">
+            <div class="container">
+                <h2 class="section-title">Mis Proyectos</h2>
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="https://via.placeholder.com/300x200" alt="Proyecto 3">
+                        </div>
+                        <div class="project-info">
+                            <h3>Landing Page Creativa</h3>
+                            <p>Una página de aterrizaje con animaciones CSS fluidas y un diseño de píxeles implementado con JavaScript.</p>
+                            <a href="#" target="_blank" class="btn secondary-btn">Ver Proyecto</a>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="https://via.placeholder.com/300x200" alt="Proyecto 4">
+                        </div>
+                        <div class="project-info">
+                            <h3>Mini Juego Web</h3>
+                            <p>Un pequeño juego desarrollado con JavaScript puro para demostrar habilidades lógicas y de manipulación del DOM.</p>
+                            <a href="#" target="_blank" class="btn secondary-btn">Ver Proyecto</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact-section section-padding bg-light">
+            <div class="container">
+                <h2 class="section-title">Contáctame</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Información de Contacto</h3>
+                        <ul>
+                            <li><strong>Email:</strong> <a href="mailto:andradekasey10@gmail.com">andradekasey10@gmail.com</a></li>
+                            <li><strong>Teléfono:</strong> +573 99 194 5978</li>
+                            <li><strong>Ubicación:</strong> Guayaquil, Ecuador</li>
+                        </ul>
+                    </div>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nombre</label>
+                            <input type="text" id="name" name="name" required aria-required="true">
+                            <span class="error-message" aria-live="polite"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required aria-required="true">
+                            <span class="error-message" aria-live="polite"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mensaje</label>
+                            <textarea id="message" name="message" rows="5" required aria-required="true"></textarea>
+                            <span class="error-message" aria-live="polite"></span>
+                        </div>
+                        <button type="submit" class="btn primary-btn">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Mi Portfolio. Todos los derechos reservados.</p>
+            <div class="social-links">
+                <a href="#" target="_blank" aria-label="LinkedIn"><img src="https://img.icons8.com/ios-filled/24/ffffff/linkedin.png" alt="LinkedIn"></a>
+                <a href="#" target="_blank" aria-label="GitHub"><img src="https://img.icons8.com/ios-filled/24/ffffff/github.png" alt="GitHub"></a>
+                <a href="#" target="_blank" aria-label="Twitter"><img src="https://img.icons8.com/ios-filled/24/ffffff/twitter.png" alt="Twitter"></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
-</html>
+</html> 
